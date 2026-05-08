@@ -1,0 +1,51 @@
+/* spacing */
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* cards */
+.product-card{
+    border: 2px solid black;
+    border-radius: 8px;
+    display:grid;
+    width: 300px;
+    padding: 15px;
+    background-color: white;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba (0,0,0,0,1);   
+}
+
+/* button */
+.button{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.button:hover{
+    background-color: #015404;
+    transition: 1s;
+}
+
+/* adjust for tablet */
+@media(max-width: 768px){
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+}
+
+/* adjust fo phone */
+@media(max-width: 480px){
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+}    
